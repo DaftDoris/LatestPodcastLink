@@ -46,6 +46,6 @@
     "typescript": "6.0.3",
     "webpack": "5.114.1",
     "webpack-cli": "7.3.3",
-    "wrangler": "4.176.0"
+    "wrangler": "4.176.1"
   }
 }
